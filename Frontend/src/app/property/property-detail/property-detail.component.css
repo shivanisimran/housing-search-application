@@ -1,0 +1,12 @@
+.card {
+    min-height: 600px;
+}
+
+.card-img-top {
+    padding: 10px;
+    height: 250px;
+}
+
+.tab-panel {
+    height: 100%;
+}

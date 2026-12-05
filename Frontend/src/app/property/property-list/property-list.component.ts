@@ -25,14 +25,6 @@ export class PropertyListComponent implements OnInit {
       this.housingService.getAllProperties(this.SellRent).subscribe(
           data=>{
             this.properties.set(data);
-            // const savedProperty = localStorage.getItem('newProp');
-
-            // if (savedProperty) {
-            //   const newProperty = JSON.parse(savedProperty) as IPropertyBase;
-            //   if (newProperty.SellRent === this.SellRent) {
-            //     this.properties.update(properties => [newProperty, ...properties]);
-            //   }
-            // }
             console.log(data);
           },
           error=>{
